@@ -1,0 +1,15 @@
+{
+  "name": "toolshop-cypress",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "npm run test:chrome",
+    "test:chrome": "cypress run --browser chrome --headless",
+    "test:firefox": "cypress run --browser firefox --headless",
+    "test:edge": "cypress run --browser edge --headless",
+    "test:all": "npm run test:chrome && npm run test:firefox && npm run test:edge"
+  },
+  "devDependencies": {
+    "cypress": "16.4.0"
+  }
+}
